@@ -16,6 +16,12 @@ The project explores the trade-off between strategic decision-making, winning pe
 
 The system uses a standard 6 × 7 Connect Four board and supports Human vs. AI and AI vs. AI gameplay.
 
+## Gameplay Demo
+
+Alpha-Beta self-play at search depth 6, showing the final board, explored nodes, move selection, and execution time. This demonstration ended in a draw.
+
+![Alpha-Beta gameplay at depth 6](alphabeta-gameplay.png)
+
 ## Key Features
 
 - Intelligent AI opponents
