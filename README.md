@@ -146,7 +146,7 @@ These findings are specific to the tested configurations and limited number of g
 | `EXPERIMENTS (1).py` | Alpha-Beta self-play experiments |
 | `MCTS-EXPERIMENTS (1).py` | MCTS self-play experiments |
 | `Comparison (1).py` | Direct algorithm comparison |
-| CSV and XLS files | Experimental results and timing data |
+| CSV data files | Experimental results and timing data (some original filenames end in `.csv.xls`) |
 | `README.md` | Project documentation |
 | `LICENSE.txt` | Copyright and usage permissions |
 
@@ -154,7 +154,7 @@ These findings are specific to the tested configurations and limited number of g
 
 ### Requirements
 
-- Python 3
+- Python 3.10 or newer (required by the MCTS type annotations)
 - No external Python libraries required
 
 ### Clone the Repository
@@ -176,6 +176,12 @@ python3 main.py
 python3 demo_mcts.py
 ```
 
+For AI vs. AI gameplay with Alpha-Beta and MCTS, run:
+
+```bash
+python3 demo_mcts.py --mode ai --yellow-ai alphabeta --red-ai mcts --simulations 1000
+```
+
 ### Run MCTS Benchmark
 
 ```bash
@@ -183,6 +189,8 @@ python3 benchmark_mcts.py
 ```
 
 ### Run Experiments
+
+The full experiments can take several minutes or longer, with a 30-minute limit per game. Run benchmarks and experiments in a separate copy of the repository to preserve the original recorded CSV results; these scripts write output files and may overwrite existing files with the same names.
 
 Alpha-Beta vs. Alpha-Beta:
 
@@ -209,6 +217,12 @@ The repository includes experimental results and execution time measurements for
 - [Algorithm Comparison Results](comparison_results_final.csv)
 - [Comparison Move Execution Times](comparison_move_times_final.csv)
 - [MCTS Benchmark Results](mcts_timings.csv)
+- [Alpha-Beta Self-Play Results](alpha_beta_results_final.csv.xls)
+- [Alpha-Beta Move Execution Times](alpha_beta_move_times_final.csv.xls)
+- [MCTS Self-Play Results](mcts_results_final.csv.xls)
+- [MCTS Move Execution Times](mcts_move_times_final.csv.xls)
+
+The files ending in `.csv.xls` contain comma-separated text rather than native Excel workbooks; their original filenames are retained.
 
 ## Future Improvements
 
@@ -227,6 +241,7 @@ The repository includes experimental results and execution time measurements for
 
 ## Academic Information
 
+- **University:** Imam Mohammad Ibn Saud Islamic University
 - **College:** College of Computer and Information Sciences
 - **Department:** Computer Science
 - **Course:** Artificial Intelligence (CS1360)
@@ -235,4 +250,4 @@ The repository includes experimental results and execution time measurements for
 
 ## License
 
-See [LICENSE.txt](LICENSE.txt) for copyright and usage permissions.
+See [LICENSE.txt](LICENSE.txt) for copyright and usage permissions. The project is available for educational and non-commercial research use under the stated attribution and permission terms.
