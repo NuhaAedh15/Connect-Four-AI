@@ -1,0 +1,7 @@
+Depth,Starting Player,Winner,Moves,Yellow Time,Red Time,Total Time,Timeout Reason
+2,Yellow,Draw,42,0.0232,0.0256,0.0519,
+2,Red,Draw,42,0.0251,0.0237,0.0517,
+6,Yellow,Draw,42,2.0322,2.3863,4.4228,
+6,Red,Draw,42,2.3967,2.0152,4.4156,
+10,Yellow,Yellow,33,254.9531,266.4789,521.4343,
+10,Red,Red,33,264.2283,206.8923,471.1227,

@@ -1,0 +1,7 @@
+Simulations,Starting Player,Winner,Moves,Yellow Time,Red Time,Total Time,Timeout Reason
+100,Yellow,Yellow,27,0.9414,0.8431,1.7859,
+100,Red,Red,27,0.8439,0.9365,1.7817,
+1000,Yellow,Yellow,35,11.8611,11.3599,23.2232,
+1000,Red,Red,35,11.5717,12.0983,23.6723,
+2000,Yellow,Yellow,21,10.8217,10.2266,21.0493,
+2000,Red,Red,21,16.978,18.419,35.3984,
