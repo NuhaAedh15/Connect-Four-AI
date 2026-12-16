@@ -241,7 +241,7 @@ The files ending in `.csv.xls` contain comma-separated text rather than native E
 
 ## Academic Information
 
-- **University:** Imam Mohammad Ibn Saud Islamic University
+
 - **College:** College of Computer and Information Sciences
 - **Department:** Computer Science
 - **Course:** Artificial Intelligence (CS1360)
